@@ -1,0 +1,2128 @@
+{
+  "version": 1,
+  "ciudadActiva": "quito",
+  "ciudades": [
+    {
+      "slug": "quito",
+      "nombre": "Quito",
+      "centro": {
+        "lat": -0.2201,
+        "lng": -78.5121
+      },
+      "zoomInicial": 13,
+      "limites": {
+        "sur": -0.35,
+        "oeste": -78.6,
+        "norte": 0.05,
+        "este": -78.35
+      },
+      "zonaHoraria": "America/Guayaquil",
+      "portada": {
+        "variantes": [
+          {
+            "src": "/fotos/portada-500.jpg",
+            "ancho": 500
+          },
+          {
+            "src": "/fotos/portada-960.jpg",
+            "ancho": 960
+          },
+          {
+            "src": "/fotos/portada-1280.jpg",
+            "ancho": 1280
+          },
+          {
+            "src": "/fotos/portada-1920.jpg",
+            "ancho": 1920
+          }
+        ],
+        "ancho": 1920,
+        "alto": 1440,
+        "alt": "Tejados, cúpulas e iglesias del Centro Histórico vistos desde lo alto, en blanco y negro",
+        "autor": "David Adam Kess",
+        "licencia": {
+          "nombre": "CC BY-SA 4.0",
+          "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+        },
+        "origen": {
+          "nombre": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:%28La_Bas%C3%ADlica_del_Voto_Nacional%2C_Quito%29_a1_a_view_around_quito.JPG"
+        }
+      }
+    }
+  ],
+  "lugares": [
+    {
+      "direccion": {
+        "estado": "secundario",
+        "valor": "Entre García Moreno, Chile, Venezuela y Espejo, Centro Histórico",
+        "fuentes": [
+          {
+            "nombre": "Wikipedia (español)",
+            "url": "https://es.wikipedia.org/wiki/Plaza_de_la_Independencia_(Quito)",
+            "consultadaEl": "2026-12-17"
+          }
+        ]
+      },
+      "historia": {
+        "estado": "secundario",
+        "valor": "Según Wikipedia, en 1564 se colocó en la plaza una fuente, obra del gobernador Hernando Salazar. En 1906 se inauguró el Monumento a la Independencia y la plaza tomó su nombre actual, y en 1910 se instalaron la verja y las portadas de Francisco Durini. Se encuentra a unos 2.818 m de altitud.\n\nEl portal municipal Quito Informa le calcula unos 8.100 m², con lados de unos 90 m, y explica que el monumento recuerda a los héroes del 10 de agosto de 1809.",
+        "fuentes": [
+          {
+            "nombre": "Wikipedia (español)",
+            "url": "https://es.wikipedia.org/wiki/Plaza_de_la_Independencia_(Quito)",
+            "consultadaEl": "2026-12-17"
+          },
+          {
+            "nombre": "Quito Informa (Municipio de Quito)",
+            "url": "https://www.quitoinforma.gob.ec/2023/09/07/cinco-lugares-emblematicos-de-quito-patrimonio-cultural-de-la-humanidad/",
+            "consultadaEl": "2026-12-17"
+          }
+        ]
+      },
+      "horarios": {
+        "estado": "no_verificado",
+        "valor": null
+      },
+      "tarifas": {
+        "estado": "no_verificado",
+        "valor": null
+      },
+      "webOficial": {
+        "estado": "no_verificado",
+        "valor": null
+      },
+      "accesibilidad": {
+        "estado": "no_verificado",
+        "valor": null
+      },
+      "fotos": [
+        {
+          "variantes": [
+            {
+              "src": "/fotos/plaza-grande-500.jpg",
+              "ancho": 500
+            },
+            {
+              "src": "/fotos/plaza-grande-960.jpg",
+              "ancho": 960
+            }
+          ],
+          "ancho": 960,
+          "alto": 718,
+          "alt": "Explanada de la Plaza Grande con palmeras, bancos con gente y el Palacio de Carondelet al fondo",
+          "autor": "Arabsalam",
+          "licencia": {
+            "nombre": "CC BY-SA 4.0",
+            "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+          },
+          "origen": {
+            "nombre": "Wikimedia Commons",
+            "url": "https://commons.wikimedia.org/wiki/File:Palacio_de_Carondelet_Quito_Ecuador_1509.jpg"
+          }
+        }
+      ],
+      "slug": "plaza-grande",
+      "ciudad": "quito",
+      "nombre": "Plaza Grande",
+      "categoria": "patrimonio",
+      "estado": "publicado",
+      "ubicacion": {
+        "estado": "secundario",
+        "valor": {
+          "lat": -0.22011,
+          "lng": -78.51209,
+          "precision": "exacta"
+        },
+        "fuentes": [
+          {
+            "nombre": "OpenStreetMap",
+            "url": "https://www.openstreetmap.org/way/24734054",
+            "consultadaEl": "2026-12-17"
+          }
+        ]
+      }
+    },
+    {
+      "direccion": {
+        "estado": "secundario",
+        "valor": "Calles Carchi y Venezuela, sector Santa Prisca",
+        "fuentes": [
+          {
+            "nombre": "Wikipedia (español)",
+            "url": "https://es.wikipedia.org/wiki/Bas%C3%ADlica_del_Voto_Nacional",
+            "consultadaEl": "2026-12-17"
+          }
+        ]
+      },
+      "historia": {
+        "estado": "secundario",
+        "valor": "Un decreto de Luis Cordero del 23 de julio de 1883, ratificado el 5 de marzo de 1884, impulsó la obra. El proyecto es del arquitecto Émile Tarlier, con planos fechados entre 1890 y 1896. En 1924 ya se celebraban misas en la nave central y sonaban las campanas; Juan Pablo II la bendijo el 30 de enero de 1985 y se consagró el 12 de julio de 1988.\n\nSegún Quito Informa, es un templo neogótico, el mayor de América, de unos 140 m de largo y con gárgolas que representan fauna ecuatoriana.",
+        "fuentes": [
+          {
+            "nombre": "Wikipedia (español)",
+            "url": "https://es.wikipedia.org/wiki/Bas%C3%ADlica_del_Voto_Nacional",
+            "consultadaEl": "2026-12-17"
+          },
+          {
+            "nombre": "Quito Informa (Municipio de Quito)",
+            "url": "https://www.quitoinforma.gob.ec/2023/09/07/cinco-lugares-emblematicos-de-quito-patrimonio-cultural-de-la-humanidad/",
+            "consultadaEl": "2026-12-17"
+          }
+        ]
+      },
+      "horarios": {
+        "estado": "no_verificado",
+        "valor": null
+      },
+      "tarifas": {
+        "estado": "no_verificado",
+        "valor": null
+      },
+      "webOficial": {
+        "estado": "no_verificado",
+        "valor": null
+      },
+      "accesibilidad": {
+        "estado": "no_verificado",
+        "valor": null
+      },
+      "fotos": [
+        {
+          "variantes": [
+            {
+              "src": "/fotos/basilica-del-voto-nacional-500.jpg",
+              "ancho": 500
+            },
+            {
+              "src": "/fotos/basilica-del-voto-nacional-960.jpg",
+              "ancho": 960
+            }
+          ],
+          "ancho": 960,
+          "alto": 720,
+          "alt": "Las dos torres de la Basílica asoman al final de una calle, en blanco y negro",
+          "autor": "David Adam Kess",
+          "licencia": {
+            "nombre": "CC BY-SA 4.0",
+            "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+          },
+          "origen": {
+            "nombre": "Wikimedia Commons",
+            "url": "https://commons.wikimedia.org/wiki/File:%28Bas%C3%ADlica_del_Voto_Nacional%29_Centro_Hist%C3%B3rico_Quito.JPG"
+          }
+        }
+      ],
+      "slug": "basilica-del-voto-nacional",
+      "ciudad": "quito",
+      "nombre": "Basílica del Voto Nacional",
+      "categoria": "patrimonio",
+      "estado": "publicado",
+      "ubicacion": {
+        "estado": "secundario",
+        "valor": {
+          "lat": -0.21473,
+          "lng": -78.50732,
+          "precision": "exacta"
+        },
+        "fuentes": [
+          {
+            "nombre": "OpenStreetMap",
+            "url": "https://www.openstreetmap.org/way/107938444",
+            "consultadaEl": "2026-12-17"
+          }
+        ]
+      }
+    },
+    {
+      "direccion": {
+        "estado": "secundario",
+        "valor": "Calle Sucre",
+        "fuentes": [
+          {
+            "nombre": "OpenStreetMap",
+            "url": "https://www.openstreetmap.org/way/673869411",
+            "consultadaEl": "2026-12-17"
+          }
+        ]
+      },
+      "historia": {
+        "estado": "secundario",
+        "valor": "Los jesuitas llegaron a Quito el 19 de julio de 1586. La fachada se comenzó en 1722, se suspendió en 1725, se retomó en 1760 y se terminó el 24 de julio de 1765. El 31 de enero de 1996 un incendio afectó al templo. La propia página de Wikipedia avisa de que algunas fechas son poco consistentes y de que faltan citas.\n\nSegún Quito Informa, la fachada es de piedra volcánica, la construcción duró unos 160 años y el interior está cubierto casi por completo de pan de oro.",
+        "fuentes": [
+          {
+            "nombre": "Wikipedia (español)",
+            "url": "https://es.wikipedia.org/wiki/Iglesia_de_la_Compa%C3%B1%C3%ADa_(Quito)",
+            "consultadaEl": "2026-12-17"
+          },
+          {
+            "nombre": "Quito Informa (Municipio de Quito)",
+            "url": "https://www.quitoinforma.gob.ec/2023/09/07/cinco-lugares-emblematicos-de-quito-patrimonio-cultural-de-la-humanidad/",
+            "consultadaEl": "2026-12-17"
+          }
+        ]
+      },
+      "horarios": {
+        "estado": "no_verificado",
+        "valor": null
+      },
+      "tarifas": {
+        "estado": "no_verificado",
+        "valor": null
+      },
+      "webOficial": {
+        "estado": "no_verificado",
+        "valor": null
+      },
+      "accesibilidad": {
+        "estado": "no_verificado",
+        "valor": null
+      },
+      "fotos": [
+        {
+          "variantes": [
+            {
+              "src": "/fotos/iglesia-de-la-compania-de-jesus-500.jpg",
+              "ancho": 500
+            },
+            {
+              "src": "/fotos/iglesia-de-la-compania-de-jesus-960.jpg",
+              "ancho": 960
+            }
+          ],
+          "ancho": 960,
+          "alto": 640,
+          "alt": "Fachada de piedra tallada de la iglesia vista desde abajo, con columnas retorcidas, en blanco y negro",
+          "autor": "Paulakindsvater",
+          "licencia": {
+            "nombre": "CC BY-SA 4.0",
+            "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+          },
+          "origen": {
+            "nombre": "Wikimedia Commons",
+            "url": "https://commons.wikimedia.org/wiki/File:Fachada_iglesia_de_la_compa%C3%B1ia.jpg"
+          }
+        }
+      ],
+      "slug": "iglesia-de-la-compania-de-jesus",
+      "ciudad": "quito",
+      "nombre": "Iglesia de La Compañía de Jesús",
+      "categoria": "patrimonio",
+      "estado": "publicado",
+      "ubicacion": {
+        "estado": "secundario",
+        "valor": {
+          "lat": -0.22079,
+          "lng": -78.51383,
+          "precision": "exacta"
+        },
+        "fuentes": [
+          {
+            "nombre": "OpenStreetMap",
+            "url": "https://www.openstreetmap.org/way/673869411",
+            "consultadaEl": "2026-12-17"
+          }
+        ]
+      }
+    },
+    {
+      "direccion": {
+        "estado": "secundario",
+        "valor": "Plaza de San Francisco, Centro Histórico",
+        "fuentes": [
+          {
+            "nombre": "OpenStreetMap",
+            "url": "https://www.openstreetmap.org/node/13826197382",
+            "consultadaEl": "2026-12-17"
+          },
+          {
+            "nombre": "Wikipedia (español)",
+            "url": "https://es.wikipedia.org/wiki/Iglesia_y_convento_de_San_Francisco_(Quito)",
+            "consultadaEl": "2026-12-17"
+          }
+        ]
+      },
+      "historia": {
+        "estado": "secundario",
+        "valor": "El conjunto se fundó el 25 de enero de 1535 bajo el título de San Pablo Apóstol. El edificio actual se inició hacia 1550, la obra principal quedó terminada hacia 1680 y se inauguró oficialmente en 1705. El terremoto de 1755 destruyó el artesonado mudéjar de la nave. Ocupa unas 3,5 hectáreas.\n\nQuito Informa lo presenta como el primer templo franciscano de la Real Audiencia, con 13 claustros, 3 iglesias, un gran atrio y más de 3.500 obras coloniales, y recuerda su apodo de «el Escorial del Nuevo Mundo».",
+        "fuentes": [
+          {
+            "nombre": "Wikipedia (español)",
+            "url": "https://es.wikipedia.org/wiki/Iglesia_y_convento_de_San_Francisco_(Quito)",
+            "consultadaEl": "2026-12-17"
+          },
+          {
+            "nombre": "Quito Informa (Municipio de Quito)",
+            "url": "https://www.quitoinforma.gob.ec/2023/09/07/cinco-lugares-emblematicos-de-quito-patrimonio-cultural-de-la-humanidad/",
+            "consultadaEl": "2026-12-17"
+          }
+        ]
+      },
+      "horarios": {
+        "estado": "no_verificado",
+        "valor": null
+      },
+      "tarifas": {
+        "estado": "no_verificado",
+        "valor": null
+      },
+      "webOficial": {
+        "estado": "no_verificado",
+        "valor": null
+      },
+      "accesibilidad": {
+        "estado": "no_verificado",
+        "valor": null
+      },
+      "fotos": [],
+      "slug": "iglesia-de-san-francisco",
+      "ciudad": "quito",
+      "nombre": "Iglesia de San Francisco",
+      "categoria": "patrimonio",
+      "estado": "publicado",
+      "ubicacion": {
+        "estado": "secundario",
+        "valor": {
+          "lat": -0.22048,
+          "lng": -78.51526,
+          "precision": "exacta"
+        },
+        "fuentes": [
+          {
+            "nombre": "OpenStreetMap",
+            "url": "https://www.openstreetmap.org/node/13826197382",
+            "consultadaEl": "2026-12-17"
+          }
+        ]
+      }
+    },
+    {
+      "direccion": {
+        "estado": "secundario",
+        "valor": "Calle Juan de Dios Morales (La Ronda), Centro Histórico",
+        "fuentes": [
+          {
+            "nombre": "Wikipedia (español)",
+            "url": "https://es.wikipedia.org/wiki/Calle_La_Ronda_(Quito)",
+            "consultadaEl": "2026-12-17"
+          }
+        ]
+      },
+      "historia": {
+        "estado": "secundario",
+        "valor": "El nombre oficial de la calle es Juan de Dios Morales. Es de origen colonial, sin una fecha concreta. En el siglo XX tuvo vida nocturna con artistas, después decayó y en el siglo XXI fue restaurada, sin que la fuente precise el año.\n\nEl Municipio, a través de Quito Informa, recuerda que en el siglo XVIII se encontraban en ella chicherías, casas de empeño, zapaterías, talleres de imaginería y panaderías.",
+        "fuentes": [
+          {
+            "nombre": "Wikipedia (español)",
+            "url": "https://es.wikipedia.org/wiki/Calle_La_Ronda_(Quito)",
+            "consultadaEl": "2026-12-17"
+          },
+          {
+            "nombre": "Quito Informa (Municipio de Quito)",
+            "url": "https://www.quitoinforma.gob.ec/2025/01/08/con-entrada-gratuita-disfrute-del-arte-japones-y-la-historia-de-la-ronda/",
+            "consultadaEl": "2026-12-17"
+          }
+        ]
+      },
+      "horarios": {
+        "estado": "no_verificado",
+        "valor": null
+      },
+      "tarifas": {
+        "estado": "no_verificado",
+        "valor": null
+      },
+      "webOficial": {
+        "estado": "no_verificado",
+        "valor": null
+      },
+      "accesibilidad": {
+        "estado": "no_verificado",
+        "valor": null
+      },
+      "fotos": [
+        {
+          "variantes": [
+            {
+              "src": "/fotos/calle-la-ronda-500.jpg",
+              "ancho": 500
+            },
+            {
+              "src": "/fotos/calle-la-ronda-960.jpg",
+              "ancho": 960
+            }
+          ],
+          "ancho": 960,
+          "alto": 665,
+          "alt": "Calle estrecha de casas amarillas con balcones y faroles encendidos al anochecer",
+          "autor": "Diego Delso",
+          "licencia": {
+            "nombre": "CC BY-SA 4.0",
+            "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+          },
+          "origen": {
+            "nombre": "Wikimedia Commons",
+            "url": "https://commons.wikimedia.org/wiki/File:Calle_de_la_Ronda%2C_Quito%2C_Ecuador%2C_2015-07-22%2C_DD_215.JPG"
+          }
+        }
+      ],
+      "slug": "calle-la-ronda",
+      "ciudad": "quito",
+      "nombre": "Calle La Ronda",
+      "categoria": "patrimonio",
+      "estado": "publicado",
+      "ubicacion": {
+        "estado": "secundario",
+        "valor": {
+          "lat": -0.22374,
+          "lng": -78.51514,
+          "precision": "representativa",
+          "referencia": "Un tramo de la calle, uno de los dos mapeados en OpenStreetMap"
+        },
+        "fuentes": [
+          {
+            "nombre": "OpenStreetMap",
+            "url": "https://www.openstreetmap.org/way/31153096",
+            "consultadaEl": "2026-12-17"
+          }
+        ]
+      }
+    },
+    {
+      "direccion": {
+        "estado": "oficial",
+        "valor": "García Moreno N10-43, entre Chile y Espejo",
+        "fuentes": [
+          {
+            "nombre": "gob.ec (Presidencia de la República)",
+            "url": "https://www.gob.ec/pr/tramites/ingreso-museos-presidencia-republica-0",
+            "consultadaEl": "2026-12-17"
+          }
+        ]
+      },
+      "historia": {
+        "estado": "secundario",
+        "valor": "Tras el terremoto de 1627 se reconstruyó en piedra, ladrillo y cal. Entre 1799 y 1801 lo reformó el presidente de la Audiencia, el barón de Carondelet. En 1841 recibió una reforma neoclásica de Teodoro Lavezzari. El 6 de agosto de 1875 García Moreno fue asesinado en su escalinata. Entre 1956 y 1960 se demolió casi todo el edificio colonial y se conservó la fachada.",
+        "fuentes": [
+          {
+            "nombre": "Wikipedia (español)",
+            "url": "https://es.wikipedia.org/wiki/Palacio_de_Carondelet",
+            "consultadaEl": "2026-12-17"
+          }
+        ]
+      },
+      "horarios": {
+        "estado": "oficial",
+        "valor": {
+          "resumen": "Visita al museo de lunes a viernes, con turno previo",
+          "lineas": [
+            "Museo del Palacio de Gobierno, lunes a viernes: 09:00–16:00",
+            "Visitas guiadas con turno previo, que se pide por correo o teléfono según la página oficial del trámite"
+          ]
+        },
+        "fuentes": [
+          {
+            "nombre": "gob.ec (Presidencia de la República)",
+            "url": "https://www.gob.ec/pr/tramites/ingreso-museos-presidencia-republica-0",
+            "consultadaEl": "2026-12-17"
+          }
+        ]
+      },
+      "tarifas": {
+        "estado": "oficial",
+        "valor": {
+          "resumen": "Gratuito",
+          "lineas": [
+            "Se exige cédula o pasaporte",
+            "Menores de edad y personas con discapacidad deben ir acompañados"
+          ]
+        },
+        "fuentes": [
+          {
+            "nombre": "gob.ec (Presidencia de la República)",
+            "url": "https://www.gob.ec/pr/tramites/ingreso-museos-presidencia-republica-0",
+            "consultadaEl": "2026-12-17"
+          }
+        ]
+      },
+      "webOficial": {
+        "estado": "oficial",
+        "valor": "https://www.gob.ec/pr/tramites/ingreso-museos-presidencia-republica-0",
+        "fuentes": [
+          {
+            "nombre": "gob.ec (Presidencia de la República)",
+            "url": "https://www.gob.ec/pr/tramites/ingreso-museos-presidencia-republica-0",
+            "consultadaEl": "2026-12-17"
+          }
+        ]
+      },
+      "accesibilidad": {
+        "estado": "no_verificado",
+        "valor": null
+      },
+      "fotos": [
+        {
+          "variantes": [
+            {
+              "src": "/fotos/palacio-de-carondelet-500.jpg",
+              "ancho": 500
+            },
+            {
+              "src": "/fotos/palacio-de-carondelet-960.jpg",
+              "ancho": 960
+            }
+          ],
+          "ancho": 960,
+          "alto": 640,
+          "alt": "Fachada blanca del palacio con una larga fila de columnas sobre un muro de piedra",
+          "autor": "Taty2007",
+          "licencia": {
+            "nombre": "CC BY 3.0",
+            "url": "https://creativecommons.org/licenses/by/3.0/"
+          },
+          "origen": {
+            "nombre": "Wikimedia Commons",
+            "url": "https://commons.wikimedia.org/wiki/File:Carondelet_-_Quito.JPG"
+          }
+        }
+      ],
+      "slug": "palacio-de-carondelet",
+      "ciudad": "quito",
+      "nombre": "Palacio de Carondelet",
+      "categoria": "patrimonio",
+      "estado": "publicado",
+      "ubicacion": {
+        "estado": "secundario",
+        "valor": {
+          "lat": -0.21972,
+          "lng": -78.51263,
+          "precision": "exacta"
+        },
+        "fuentes": [
+          {
+            "nombre": "OpenStreetMap",
+            "url": "https://www.openstreetmap.org/node/8844024311",
+            "consultadaEl": "2026-12-17"
+          }
+        ]
+      }
+    },
+    {
+      "direccion": {
+        "estado": "oficial",
+        "valor": "García Moreno S1-47 y Rocafuerte",
+        "fuentes": [
+          {
+            "nombre": "Museos de Quito",
+            "url": "https://museosquito.gob.ec/espacios/museo-de-la-ciudad/",
+            "consultadaEl": "2026-12-17"
+          }
+        ]
+      },
+      "historia": {
+        "estado": "secundario",
+        "valor": "Se fundó el 23 de julio de 1998. Ocupa el antiguo hospital San Juan de Dios, un edificio patrimonial de más de 450 años.",
+        "fuentes": [
+          {
+            "nombre": "Wikipedia (español)",
+            "url": "https://es.wikipedia.org/wiki/Museo_de_la_Ciudad_(Quito)",
+            "consultadaEl": "2026-12-17"
+          },
+          {
+            "nombre": "Museos de Quito",
+            "url": "https://museosquito.gob.ec/espacios/museo-de-la-ciudad/",
+            "consultadaEl": "2026-12-17"
+          }
+        ]
+      },
+      "horarios": {
+        "estado": "oficial",
+        "valor": {
+          "resumen": "Abierto de martes a domingo",
+          "lineas": [
+            "Martes a viernes: 08:30–16:30 (última entrada, 16:00)",
+            "Sábado: 09:30–19:00 (última entrada, 18:00)",
+            "Domingos y feriados: 09:00–17:30 (última entrada, 16:30)"
+          ]
+        },
+        "fuentes": [
+          {
+            "nombre": "fundacionmuseosquito.gob.ec",
+            "url": "https://fundacionmuseosquito.gob.ec/museo-de-la-ciudad/",
+            "consultadaEl": "2026-12-17"
+          }
+        ],
+        "discrepancias": [
+          {
+            "descripcion": "Miércoles a viernes, 08:30–16:30 (último ingreso, 15:45); fines de semana y feriados, 09:30–17:30 (último ingreso, 16:45)",
+            "fuente": {
+              "nombre": "Museos de Quito",
+              "url": "https://museosquito.gob.ec/espacios/museo-de-la-ciudad/",
+              "consultadaEl": "2026-12-17"
+            }
+          }
+        ]
+      },
+      "tarifas": {
+        "estado": "no_verificado",
+        "valor": null
+      },
+      "webOficial": {
+        "estado": "oficial",
+        "valor": "https://fundacionmuseosquito.gob.ec/museo-de-la-ciudad/",
+        "fuentes": [
+          {
+            "nombre": "fundacionmuseosquito.gob.ec",
+            "url": "https://fundacionmuseosquito.gob.ec/museo-de-la-ciudad/",
+            "consultadaEl": "2026-12-17"
+          }
+        ]
+      },
+      "accesibilidad": {
+        "estado": "no_verificado",
+        "valor": null
+      },
+      "fotos": [
+        {
+          "variantes": [
+            {
+              "src": "/fotos/museo-de-la-ciudad-500.jpg",
+              "ancho": 500
+            },
+            {
+              "src": "/fotos/museo-de-la-ciudad-960.jpg",
+              "ancho": 960
+            }
+          ],
+          "ancho": 960,
+          "alto": 720,
+          "alt": "Pared blanca del museo con ventanas enrejadas y dos árboles pequeños en la acera",
+          "autor": "David Adam Kess",
+          "licencia": {
+            "nombre": "CC BY-SA 4.0",
+            "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+          },
+          "origen": {
+            "nombre": "Wikimedia Commons",
+            "url": "https://commons.wikimedia.org/wiki/File:Museo_de_la_Ciudad%2C_Quito_%28exterior%29_pic_a3.JPG"
+          }
+        }
+      ],
+      "slug": "museo-de-la-ciudad",
+      "ciudad": "quito",
+      "nombre": "Museo de la Ciudad",
+      "categoria": "museos",
+      "estado": "publicado",
+      "ubicacion": {
+        "estado": "secundario",
+        "valor": {
+          "lat": -0.22307,
+          "lng": -78.51501,
+          "precision": "exacta"
+        },
+        "fuentes": [
+          {
+            "nombre": "OpenStreetMap",
+            "url": "https://www.openstreetmap.org/relation/20231454",
+            "consultadaEl": "2026-12-17"
+          }
+        ]
+      }
+    },
+    {
+      "direccion": {
+        "estado": "oficial",
+        "valor": "Calle Cuenca N1-41, entre Bolívar y Rocafuerte",
+        "fuentes": [
+          {
+            "nombre": "Casa del Alabado",
+            "url": "https://alabado.org/",
+            "consultadaEl": "2026-12-17"
+          }
+        ]
+      },
+      "historia": {
+        "estado": "no_verificado",
+        "valor": null
+      },
+      "horarios": {
+        "estado": "oficial",
+        "valor": {
+          "resumen": "Abierto de miércoles a domingo",
+          "lineas": [
+            "Miércoles a domingo: 09:00–17:00",
+            "Lunes y martes: solo con reserva"
+          ]
+        },
+        "fuentes": [
+          {
+            "nombre": "Casa del Alabado",
+            "url": "https://alabado.org/planifica-tu-visita/",
+            "consultadaEl": "2026-12-17"
+          }
+        ]
+      },
+      "tarifas": {
+        "estado": "oficial",
+        "valor": {
+          "resumen": "Entrada de adultos, $10",
+          "lineas": [
+            "Adultos: $10",
+            "Estudiantes con carné: $5",
+            "Adultos mayores nacionales: $5",
+            "Menores de 8 años: gratis",
+            "Personas con discapacidad y guías de turismo: gratis",
+            "Último miércoles del mes: gratis, con reserva"
+          ]
+        },
+        "fuentes": [
+          {
+            "nombre": "Casa del Alabado",
+            "url": "https://alabado.org/planifica-tu-visita/",
+            "consultadaEl": "2026-12-17"
+          }
+        ]
+      },
+      "webOficial": {
+        "estado": "oficial",
+        "valor": "https://alabado.org/",
+        "fuentes": [
+          {
+            "nombre": "Casa del Alabado",
+            "url": "https://alabado.org/",
+            "consultadaEl": "2026-12-17"
+          }
+        ]
+      },
+      "accesibilidad": {
+        "estado": "oficial",
+        "valor": "Rampas, ascensor, baño y sillas de ruedas para personas con movilidad reducida, y casilleros en recepción.",
+        "fuentes": [
+          {
+            "nombre": "Casa del Alabado",
+            "url": "https://alabado.org/planifica-tu-visita/",
+            "consultadaEl": "2026-12-17"
+          }
+        ]
+      },
+      "fotos": [
+        {
+          "variantes": [
+            {
+              "src": "/fotos/casa-del-alabado-500.jpg",
+              "ancho": 500
+            },
+            {
+              "src": "/fotos/casa-del-alabado-960.jpg",
+              "ancho": 960
+            }
+          ],
+          "ancho": 960,
+          "alto": 640,
+          "alt": "Galería de madera con techo de tejas en el patio interior de la casa",
+          "autor": "Ymblanter",
+          "licencia": {
+            "nombre": "CC BY-SA 4.0",
+            "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+          },
+          "origen": {
+            "nombre": "Wikimedia Commons",
+            "url": "https://commons.wikimedia.org/wiki/File:Quito_Museo_Casa_del_Alabado_Gallery_of_the_Inner_yard_2.jpg"
+          }
+        }
+      ],
+      "slug": "casa-del-alabado",
+      "ciudad": "quito",
+      "nombre": "Casa del Alabado",
+      "categoria": "museos",
+      "estado": "publicado",
+      "ubicacion": {
+        "estado": "secundario",
+        "valor": {
+          "lat": -0.22142,
+          "lng": -78.51602,
+          "precision": "exacta"
+        },
+        "fuentes": [
+          {
+            "nombre": "OpenStreetMap",
+            "url": "https://www.openstreetmap.org/relation/20231965",
+            "consultadaEl": "2026-12-17"
+          }
+        ]
+      }
+    },
+    {
+      "direccion": {
+        "estado": "oficial",
+        "valor": "Barrio El Placer, Oe11-271 (entrada peatonal); calles Bolívar y Rocafuerte (entrada peatonal y vehicular)",
+        "fuentes": [
+          {
+            "nombre": "Museos de Quito",
+            "url": "https://museosquito.gob.ec/espacios/yaku-parque-museo-del-agua/",
+            "consultadaEl": "2026-12-17"
+          }
+        ]
+      },
+      "historia": {
+        "estado": "no_verificado",
+        "valor": null
+      },
+      "horarios": {
+        "estado": "oficial",
+        "valor": {
+          "resumen": "Abierto de martes a domingo",
+          "lineas": [
+            "Martes a viernes: 08:00–16:30 (última entrada, 15:30)",
+            "Fines de semana y feriados: 09:00–17:30 (última entrada, 16:30)"
+          ]
+        },
+        "fuentes": [
+          {
+            "nombre": "fundacionmuseosquito.gob.ec",
+            "url": "https://fundacionmuseosquito.gob.ec/yaku-parque-museo-del-agua/",
+            "consultadaEl": "2026-12-17"
+          }
+        ],
+        "discrepancias": [
+          {
+            "descripcion": "De septiembre a junio, 08:00–16:30; en julio y agosto, 09:00–17:30",
+            "fuente": {
+              "nombre": "Museos de Quito",
+              "url": "https://museosquito.gob.ec/espacios/yaku-parque-museo-del-agua/",
+              "consultadaEl": "2026-12-17"
+            }
+          }
+        ]
+      },
+      "tarifas": {
+        "estado": "no_verificado",
+        "valor": null
+      },
+      "webOficial": {
+        "estado": "oficial",
+        "valor": "https://fundacionmuseosquito.gob.ec/yaku-parque-museo-del-agua/",
+        "fuentes": [
+          {
+            "nombre": "fundacionmuseosquito.gob.ec",
+            "url": "https://fundacionmuseosquito.gob.ec/yaku-parque-museo-del-agua/",
+            "consultadaEl": "2026-12-17"
+          }
+        ]
+      },
+      "accesibilidad": {
+        "estado": "no_verificado",
+        "valor": null
+      },
+      "fotos": [
+        {
+          "variantes": [
+            {
+              "src": "/fotos/yaku-museo-del-agua-500.jpg",
+              "ancho": 500
+            },
+            {
+              "src": "/fotos/yaku-museo-del-agua-960.jpg",
+              "ancho": 960
+            }
+          ],
+          "ancho": 960,
+          "alto": 640,
+          "alt": "Fuente y estanque junto al edificio de vidrio y estructura metálica azul del museo",
+          "autor": "Medios Públicos EP (foto de Micaela Ayala V./ANDES)",
+          "licencia": {
+            "nombre": "CC BY-SA 2.0",
+            "url": "https://creativecommons.org/licenses/by-sa/2.0/"
+          },
+          "origen": {
+            "nombre": "Wikimedia Commons",
+            "url": "https://commons.wikimedia.org/wiki/File:Yaku_-_Museo_del_Agua.jpg"
+          }
+        }
+      ],
+      "slug": "yaku-museo-del-agua",
+      "ciudad": "quito",
+      "nombre": "Yaku Museo del Agua",
+      "categoria": "museos",
+      "estado": "publicado",
+      "ubicacion": {
+        "estado": "secundario",
+        "valor": {
+          "lat": -0.21804,
+          "lng": -78.5198,
+          "precision": "exacta"
+        },
+        "fuentes": [
+          {
+            "nombre": "OpenStreetMap",
+            "url": "https://www.openstreetmap.org/node/3338748128",
+            "consultadaEl": "2026-12-17"
+          }
+        ]
+      }
+    },
+    {
+      "direccion": {
+        "estado": "oficial",
+        "valor": "Av. 6 de Diciembre y Av. Patria, edificio de la Casa de la Cultura Ecuatoriana",
+        "fuentes": [
+          {
+            "nombre": "Museo Nacional del Ecuador",
+            "url": "https://muna.culturaypatrimonio.gob.ec/index.php",
+            "consultadaEl": "2026-12-17"
+          }
+        ]
+      },
+      "historia": {
+        "estado": "oficial",
+        "valor": "Nació en 1969 como Museo Arqueológico y Galerías del Banco Central. Según su web, reabrió en 2018 en el edificio de la Casa de la Cultura Ecuatoriana.",
+        "fuentes": [
+          {
+            "nombre": "Museo Nacional del Ecuador",
+            "url": "https://muna.culturaypatrimonio.gob.ec/index.php",
+            "consultadaEl": "2026-12-17"
+          }
+        ],
+        "discrepancias": [
+          {
+            "descripcion": "La página de Wikipedia en español da fechas incoherentes entre sí sobre los inicios del museo (1927, un apartado «1939–1969» y una apertura en 1995)",
+            "fuente": {
+              "nombre": "Wikipedia (español)",
+              "url": "https://es.wikipedia.org/wiki/Museo_Nacional_del_Ecuador",
+              "consultadaEl": "2026-12-17"
+            }
+          }
+        ]
+      },
+      "horarios": {
+        "estado": "oficial",
+        "valor": {
+          "resumen": "Abierto de martes a domingo",
+          "lineas": [
+            "Martes a sábado: 10:00–17:00",
+            "Domingo: 10:00–16:00"
+          ]
+        },
+        "fuentes": [
+          {
+            "nombre": "Museo Nacional del Ecuador",
+            "url": "https://muna.culturaypatrimonio.gob.ec/index.php",
+            "consultadaEl": "2026-12-17"
+          }
+        ]
+      },
+      "tarifas": {
+        "estado": "no_verificado",
+        "valor": null
+      },
+      "webOficial": {
+        "estado": "oficial",
+        "valor": "https://muna.culturaypatrimonio.gob.ec/index.php",
+        "fuentes": [
+          {
+            "nombre": "Museo Nacional del Ecuador",
+            "url": "https://muna.culturaypatrimonio.gob.ec/index.php",
+            "consultadaEl": "2026-12-17"
+          }
+        ]
+      },
+      "accesibilidad": {
+        "estado": "no_verificado",
+        "valor": null
+      },
+      "fotos": [
+        {
+          "variantes": [
+            {
+              "src": "/fotos/museo-nacional-del-ecuador-500.jpg",
+              "ancho": 500
+            },
+            {
+              "src": "/fotos/museo-nacional-del-ecuador-960.jpg",
+              "ancho": 960
+            }
+          ],
+          "ancho": 960,
+          "alto": 742,
+          "alt": "Letrero metálico del MuNa, Museo Nacional del Ecuador, sobre una pared gris",
+          "autor": "Ranoutofusername",
+          "licencia": {
+            "nombre": "CC0 1.0",
+            "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+          },
+          "origen": {
+            "nombre": "Wikimedia Commons",
+            "url": "https://commons.wikimedia.org/wiki/File:Museo_Nacional_del_Ecuador_%28MUNA%29%2C_ingreso.jpg"
+          }
+        }
+      ],
+      "slug": "museo-nacional-del-ecuador",
+      "ciudad": "quito",
+      "nombre": "Museo Nacional del Ecuador",
+      "categoria": "museos",
+      "estado": "publicado",
+      "ubicacion": {
+        "estado": "secundario",
+        "valor": {
+          "lat": -0.21011,
+          "lng": -78.49539,
+          "precision": "exacta",
+          "referencia": "Edificio de la Casa de la Cultura Ecuatoriana"
+        },
+        "fuentes": [
+          {
+            "nombre": "OpenStreetMap",
+            "url": "https://www.openstreetmap.org/way/31281127",
+            "consultadaEl": "2026-12-17"
+          }
+        ]
+      }
+    },
+    {
+      "direccion": {
+        "estado": "oficial",
+        "valor": "Mariano Calvache E18-94 y Lorenzo Chávez, Bellavista",
+        "fuentes": [
+          {
+            "nombre": "Fundación Guayasamín",
+            "url": "https://www.guayasamin.org/",
+            "consultadaEl": "2026-12-17"
+          }
+        ]
+      },
+      "historia": {
+        "estado": "secundario",
+        "valor": "La construcción empezó en 1995 y se completó en 2002, después de la muerte de Guayasamín, según Wikipedia en inglés, que cita al New York Times. La web de la fundación indica que la UNESCO la declaró proyecto prioritario para la cultura, sin dar fecha.",
+        "fuentes": [
+          {
+            "nombre": "Wikipedia (inglés)",
+            "url": "https://en.wikipedia.org/wiki/La_Capilla_del_Hombre",
+            "consultadaEl": "2026-12-17"
+          },
+          {
+            "nombre": "Fundación Guayasamín",
+            "url": "https://www.guayasamin.org/capilla-del-hombre/",
+            "consultadaEl": "2026-12-17"
+          }
+        ]
+      },
+      "horarios": {
+        "estado": "oficial",
+        "valor": {
+          "resumen": "Abierto de martes a domingo; cerrado los lunes",
+          "lineas": [
+            "Martes a domingo: 10:00–17:00",
+            "Lunes: cerrado",
+            "Visitas guiadas en español e inglés"
+          ]
+        },
+        "fuentes": [
+          {
+            "nombre": "Fundación Guayasamín",
+            "url": "https://www.guayasamin.org/contacto.html",
+            "consultadaEl": "2026-12-17"
+          }
+        ]
+      },
+      "tarifas": {
+        "estado": "no_verificado",
+        "valor": null
+      },
+      "webOficial": {
+        "estado": "oficial",
+        "valor": "https://www.guayasamin.org/",
+        "fuentes": [
+          {
+            "nombre": "Fundación Guayasamín",
+            "url": "https://www.guayasamin.org/",
+            "consultadaEl": "2026-12-17"
+          }
+        ]
+      },
+      "accesibilidad": {
+        "estado": "no_verificado",
+        "valor": null
+      },
+      "fotos": [
+        {
+          "variantes": [
+            {
+              "src": "/fotos/capilla-del-hombre-500.jpg",
+              "ancho": 500
+            },
+            {
+              "src": "/fotos/capilla-del-hombre-960.jpg",
+              "ancho": 960
+            }
+          ],
+          "ancho": 960,
+          "alto": 640,
+          "alt": "Edificio cuadrado de piedra con un cono en el techo y la ciudad al fondo",
+          "autor": "Bernard Gagnon",
+          "licencia": {
+            "nombre": "CC BY-SA 3.0",
+            "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+          },
+          "origen": {
+            "nombre": "Wikimedia Commons",
+            "url": "https://commons.wikimedia.org/wiki/File:La_Capilla_del_Hombre%2C_Quito.jpg"
+          }
+        }
+      ],
+      "slug": "capilla-del-hombre",
+      "ciudad": "quito",
+      "nombre": "Capilla del Hombre",
+      "categoria": "museos",
+      "estado": "publicado",
+      "ubicacion": {
+        "estado": "secundario",
+        "valor": {
+          "lat": -0.19076,
+          "lng": -78.46947,
+          "precision": "exacta"
+        },
+        "fuentes": [
+          {
+            "nombre": "OpenStreetMap",
+            "url": "https://www.openstreetmap.org/way/31152844",
+            "consultadaEl": "2026-12-17"
+          }
+        ]
+      }
+    },
+    {
+      "direccion": {
+        "estado": "no_verificado",
+        "valor": null
+      },
+      "historia": {
+        "estado": "secundario",
+        "valor": "La Virgen del Panecillo es una escultura de aluminio de Agustín de la Herrán Matorras, inspirada en una obra de Bernardo de Legarda del siglo XVIII. Mide unos 30 m, o 41 m con la base, y se compone de unas 7.000 piezas. La colina está a unos 3.000 m de altitud.\n\nWikipedia recoge, para esta colina, un combate patriota con Carlos de Montúfar el 7 de noviembre de 1812.",
+        "fuentes": [
+          {
+            "nombre": "Wikipedia (español)",
+            "url": "https://es.wikipedia.org/wiki/El_Panecillo",
+            "consultadaEl": "2026-12-17"
+          }
+        ],
+        "discrepancias": [
+          {
+            "descripcion": "Quito Informa indica unas 7.400 piezas de aluminio y 41 m de altura",
+            "fuente": {
+              "nombre": "Quito Informa (Municipio de Quito)",
+              "url": "https://www.quitoinforma.gob.ec/2023/09/07/cinco-lugares-emblematicos-de-quito-patrimonio-cultural-de-la-humanidad/",
+              "consultadaEl": "2026-12-17"
+            }
+          }
+        ]
+      },
+      "horarios": {
+        "estado": "no_verificado",
+        "valor": null
+      },
+      "tarifas": {
+        "estado": "no_verificado",
+        "valor": null
+      },
+      "webOficial": {
+        "estado": "no_verificado",
+        "valor": null
+      },
+      "accesibilidad": {
+        "estado": "no_verificado",
+        "valor": null
+      },
+      "fotos": [
+        {
+          "variantes": [
+            {
+              "src": "/fotos/el-panecillo-500.jpg",
+              "ancho": 500
+            },
+            {
+              "src": "/fotos/el-panecillo-960.jpg",
+              "ancho": 960
+            }
+          ],
+          "ancho": 960,
+          "alto": 643,
+          "alt": "Colina cubierta de casas con la escultura de la Virgen en la cima",
+          "autor": "Josuadaniel",
+          "licencia": {
+            "nombre": "CC BY-SA 4.0",
+            "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+          },
+          "origen": {
+            "nombre": "Wikimedia Commons",
+            "url": "https://commons.wikimedia.org/wiki/File:Virgen_del_Panecillo.jpg"
+          }
+        }
+      ],
+      "slug": "el-panecillo",
+      "ciudad": "quito",
+      "nombre": "El Panecillo",
+      "categoria": "miradores",
+      "estado": "publicado",
+      "ubicacion": {
+        "estado": "secundario",
+        "valor": {
+          "lat": -0.2288,
+          "lng": -78.51866,
+          "precision": "exacta"
+        },
+        "fuentes": [
+          {
+            "nombre": "OpenStreetMap",
+            "url": "https://www.openstreetmap.org/node/249410842",
+            "consultadaEl": "2026-12-17"
+          }
+        ]
+      }
+    },
+    {
+      "direccion": {
+        "estado": "no_verificado",
+        "valor": null
+      },
+      "historia": {
+        "estado": "no_verificado",
+        "valor": null
+      },
+      "horarios": {
+        "estado": "oficial",
+        "valor": {
+          "resumen": "Abierto todos los días",
+          "lineas": [
+            "Lunes a jueves: 10:00–18:00",
+            "Viernes: 08:00–18:00",
+            "Sábado y domingo: 08:00–19:00",
+            "Última venta: 17:00 entre semana y 17:30 en fin de semana"
+          ]
+        },
+        "fuentes": [
+          {
+            "nombre": "TelefériQo",
+            "url": "https://www.teleferico.com.ec/horarios-y-tarifas/",
+            "consultadaEl": "2026-12-17"
+          }
+        ]
+      },
+      "tarifas": {
+        "estado": "oficial",
+        "valor": {
+          "resumen": "Con cédula ecuatoriana, adultos $5,25; tarifa estándar, adultos $9,00",
+          "lineas": [
+            "Con cédula ecuatoriana (tarifa promocional): niños $3,25; adultos $5,25; tercera edad y discapacidad $2,50",
+            "Tarifa estándar: niños $7,00; adultos $9,00; tercera edad y discapacidad $6,50"
+          ]
+        },
+        "fuentes": [
+          {
+            "nombre": "TelefériQo",
+            "url": "https://www.teleferico.com.ec/horarios-y-tarifas/",
+            "consultadaEl": "2026-12-17"
+          }
+        ]
+      },
+      "webOficial": {
+        "estado": "oficial",
+        "valor": "https://www.teleferico.com.ec/",
+        "fuentes": [
+          {
+            "nombre": "TelefériQo",
+            "url": "https://www.teleferico.com.ec/",
+            "consultadaEl": "2026-12-17"
+          }
+        ]
+      },
+      "accesibilidad": {
+        "estado": "no_verificado",
+        "valor": null
+      },
+      "fotos": [
+        {
+          "variantes": [
+            {
+              "src": "/fotos/teleferiqo-500.jpg",
+              "ancho": 500
+            },
+            {
+              "src": "/fotos/teleferiqo-960.jpg",
+              "ancho": 960
+            }
+          ],
+          "ancho": 960,
+          "alto": 720,
+          "alt": "Vista aérea de la ciudad extendida entre colinas",
+          "autor": "Byron S. Calisto I",
+          "licencia": {
+            "nombre": "CC BY-SA 3.0",
+            "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+          },
+          "origen": {
+            "nombre": "Wikimedia Commons",
+            "url": "https://commons.wikimedia.org/wiki/File:Quito_teleferico.jpg"
+          }
+        }
+      ],
+      "slug": "teleferiqo",
+      "ciudad": "quito",
+      "nombre": "TelefériQo",
+      "categoria": "miradores",
+      "estado": "publicado",
+      "ubicacion": {
+        "estado": "secundario",
+        "valor": {
+          "lat": -0.1918,
+          "lng": -78.51902,
+          "precision": "exacta",
+          "referencia": "Estación inferior"
+        },
+        "fuentes": [
+          {
+            "nombre": "OpenStreetMap",
+            "url": "https://www.openstreetmap.org/way/204810206",
+            "consultadaEl": "2026-12-17"
+          }
+        ]
+      }
+    },
+    {
+      "direccion": {
+        "estado": "no_verificado",
+        "valor": null
+      },
+      "historia": {
+        "estado": "secundario",
+        "valor": "El Palacio de Cristal, una estructura de hierro y vidrio, se trajo de Hamburgo en 1899, funcionó como Mercado de Santa Clara desde 1920, se desmontó en 2004 y volvió a abrirse en la cima del parque el 31 de julio de 2004. El parque ocupa 54 ha, nació del proyecto municipal de 1997 y está a unos 2.910 m de altitud.",
+        "fuentes": [
+          {
+            "nombre": "Wikipedia (español)",
+            "url": "https://es.wikipedia.org/wiki/Centro_cultural_Itchimb%C3%ADa",
+            "consultadaEl": "2026-12-17"
+          }
+        ]
+      },
+      "horarios": {
+        "estado": "oficial",
+        "valor": {
+          "resumen": "Abierto todos los días, de 05:00 a 19:00",
+          "lineas": [
+            "Todos los días: 05:00–19:00",
+            "Horario que el Municipio indica para sus parques metropolitanos"
+          ]
+        },
+        "fuentes": [
+          {
+            "nombre": "Quito Informa (Municipio de Quito)",
+            "url": "https://www.quitoinforma.gob.ec/2025/07/11/parques-metropolitanos-espacios-gratuitos-para-conectar-con-la-naturaleza-este-verano/",
+            "consultadaEl": "2026-12-17"
+          }
+        ]
+      },
+      "tarifas": {
+        "estado": "oficial",
+        "valor": {
+          "resumen": "Entrada gratuita",
+          "lineas": [
+            "Sin costo, según el Municipio, para sus parques metropolitanos"
+          ]
+        },
+        "fuentes": [
+          {
+            "nombre": "Quito Informa (Municipio de Quito)",
+            "url": "https://www.quitoinforma.gob.ec/2025/07/11/parques-metropolitanos-espacios-gratuitos-para-conectar-con-la-naturaleza-este-verano/",
+            "consultadaEl": "2026-12-17"
+          }
+        ]
+      },
+      "webOficial": {
+        "estado": "no_verificado",
+        "valor": null
+      },
+      "accesibilidad": {
+        "estado": "no_verificado",
+        "valor": null
+      },
+      "fotos": [
+        {
+          "variantes": [
+            {
+              "src": "/fotos/parque-itchimbia-500.jpg",
+              "ancho": 500
+            },
+            {
+              "src": "/fotos/parque-itchimbia-960.jpg",
+              "ancho": 960
+            }
+          ],
+          "ancho": 960,
+          "alto": 631,
+          "alt": "Palacio de Cristal del parque sobre el césped, con montañas cubiertas de nubes detrás",
+          "autor": "Paulo JC Nogueira",
+          "licencia": {
+            "nombre": "CC BY-SA 3.0",
+            "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+          },
+          "origen": {
+            "nombre": "Wikimedia Commons",
+            "url": "https://commons.wikimedia.org/wiki/File:Parque_Itchimbia%2C_Quito_-_Equador_-_panoramio.jpg"
+          }
+        }
+      ],
+      "slug": "parque-itchimbia",
+      "ciudad": "quito",
+      "nombre": "Parque Itchimbía",
+      "categoria": "miradores",
+      "estado": "publicado",
+      "ubicacion": {
+        "estado": "secundario",
+        "valor": {
+          "lat": -0.22306,
+          "lng": -78.49975,
+          "precision": "representativa",
+          "referencia": "Centro aproximado del parque"
+        },
+        "fuentes": [
+          {
+            "nombre": "OpenStreetMap",
+            "url": "https://www.openstreetmap.org/way/327057802",
+            "consultadaEl": "2026-12-17"
+          }
+        ]
+      }
+    },
+    {
+      "direccion": {
+        "estado": "no_verificado",
+        "valor": null
+      },
+      "historia": {
+        "estado": "no_verificado",
+        "valor": null
+      },
+      "horarios": {
+        "estado": "oficial",
+        "valor": {
+          "resumen": "Abierto todos los días, de 05:00 a 19:00",
+          "lineas": [
+            "Todos los días: 05:00–19:00",
+            "Horario que el Municipio indica para sus parques metropolitanos"
+          ]
+        },
+        "fuentes": [
+          {
+            "nombre": "Quito Informa (Municipio de Quito)",
+            "url": "https://www.quitoinforma.gob.ec/2025/07/11/parques-metropolitanos-espacios-gratuitos-para-conectar-con-la-naturaleza-este-verano/",
+            "consultadaEl": "2026-12-17"
+          }
+        ]
+      },
+      "tarifas": {
+        "estado": "oficial",
+        "valor": {
+          "resumen": "Entrada gratuita",
+          "lineas": [
+            "Sin costo, según el Municipio, para sus parques metropolitanos"
+          ]
+        },
+        "fuentes": [
+          {
+            "nombre": "Quito Informa (Municipio de Quito)",
+            "url": "https://www.quitoinforma.gob.ec/2025/07/11/parques-metropolitanos-espacios-gratuitos-para-conectar-con-la-naturaleza-este-verano/",
+            "consultadaEl": "2026-12-17"
+          }
+        ]
+      },
+      "webOficial": {
+        "estado": "no_verificado",
+        "valor": null
+      },
+      "accesibilidad": {
+        "estado": "no_verificado",
+        "valor": null
+      },
+      "fotos": [
+        {
+          "variantes": [
+            {
+              "src": "/fotos/parque-metropolitano-500.jpg",
+              "ancho": 500
+            },
+            {
+              "src": "/fotos/parque-metropolitano-960.jpg",
+              "ancho": 960
+            }
+          ],
+          "ancho": 960,
+          "alto": 720,
+          "alt": "Cabañas de madera con mesas para asados entre césped y eucaliptos",
+          "autor": "Ciencia1.com",
+          "licencia": {
+            "nombre": "CC BY-SA 3.0",
+            "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+          },
+          "origen": {
+            "nombre": "Wikimedia Commons",
+            "url": "https://commons.wikimedia.org/wiki/File:Asaderos_en_el_Parque_Metropolitano_de_Quito_-_panoramio.jpg"
+          }
+        }
+      ],
+      "slug": "parque-metropolitano",
+      "ciudad": "quito",
+      "nombre": "Parque Metropolitano",
+      "categoria": "miradores",
+      "estado": "publicado",
+      "ubicacion": {
+        "estado": "secundario",
+        "valor": {
+          "lat": -0.1783,
+          "lng": -78.46348,
+          "precision": "representativa",
+          "referencia": "Centro aproximado del parque"
+        },
+        "fuentes": [
+          {
+            "nombre": "OpenStreetMap",
+            "url": "https://www.openstreetmap.org/relation/7423719",
+            "consultadaEl": "2026-12-17"
+          }
+        ]
+      }
+    },
+    {
+      "direccion": {
+        "estado": "secundario",
+        "valor": "Entre las avenidas de los Shyris, Eloy Alfaro, Amazonas, República y Naciones Unidas (Iñaquito)",
+        "fuentes": [
+          {
+            "nombre": "Wikipedia (español)",
+            "url": "https://es.wikipedia.org/wiki/Parque_La_Carolina",
+            "consultadaEl": "2026-12-17"
+          }
+        ]
+      },
+      "historia": {
+        "estado": "secundario",
+        "valor": "En 1939 la hacienda fue donada al Municipio y en 1976 el Municipio empezó a construir el parque; la laguna se amplió en 1999. Tiene 64 ha y está a unos 2.760 m de altitud.",
+        "fuentes": [
+          {
+            "nombre": "Wikipedia (español)",
+            "url": "https://es.wikipedia.org/wiki/Parque_La_Carolina",
+            "consultadaEl": "2026-12-17"
+          }
+        ]
+      },
+      "horarios": {
+        "estado": "oficial",
+        "valor": {
+          "resumen": "Abierto todos los días, de 05:00 a 19:00",
+          "lineas": [
+            "Todos los días: 05:00–19:00",
+            "Horario que el Municipio indica para sus parques metropolitanos"
+          ]
+        },
+        "fuentes": [
+          {
+            "nombre": "Quito Informa (Municipio de Quito)",
+            "url": "https://www.quitoinforma.gob.ec/2025/07/11/parques-metropolitanos-espacios-gratuitos-para-conectar-con-la-naturaleza-este-verano/",
+            "consultadaEl": "2026-12-17"
+          }
+        ]
+      },
+      "tarifas": {
+        "estado": "oficial",
+        "valor": {
+          "resumen": "Entrada gratuita",
+          "lineas": [
+            "Sin costo, según el Municipio, para sus parques metropolitanos"
+          ]
+        },
+        "fuentes": [
+          {
+            "nombre": "Quito Informa (Municipio de Quito)",
+            "url": "https://www.quitoinforma.gob.ec/2025/07/11/parques-metropolitanos-espacios-gratuitos-para-conectar-con-la-naturaleza-este-verano/",
+            "consultadaEl": "2026-12-17"
+          }
+        ]
+      },
+      "webOficial": {
+        "estado": "no_verificado",
+        "valor": null
+      },
+      "accesibilidad": {
+        "estado": "no_verificado",
+        "valor": null
+      },
+      "fotos": [
+        {
+          "variantes": [
+            {
+              "src": "/fotos/parque-la-carolina-500.jpg",
+              "ancho": 500
+            },
+            {
+              "src": "/fotos/parque-la-carolina-960.jpg",
+              "ancho": 960
+            }
+          ],
+          "ancho": 960,
+          "alto": 720,
+          "alt": "Sendero de grava con arcos de piedra y árboles, en blanco y negro",
+          "autor": "David Adam Kess",
+          "licencia": {
+            "nombre": "CC BY-SA 4.0",
+            "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+          },
+          "origen": {
+            "nombre": "Wikimedia Commons",
+            "url": "https://commons.wikimedia.org/wiki/File:%28_black_and_white_%29_Parque_La_Carolina%2C_Quito.JPG"
+          }
+        }
+      ],
+      "slug": "parque-la-carolina",
+      "ciudad": "quito",
+      "nombre": "Parque La Carolina",
+      "categoria": "miradores",
+      "estado": "publicado",
+      "ubicacion": {
+        "estado": "secundario",
+        "valor": {
+          "lat": -0.18387,
+          "lng": -78.4847,
+          "precision": "representativa",
+          "referencia": "Centro aproximado del parque"
+        },
+        "fuentes": [
+          {
+            "nombre": "OpenStreetMap",
+            "url": "https://www.openstreetmap.org/way/31133611",
+            "consultadaEl": "2026-12-17"
+          }
+        ]
+      }
+    },
+    {
+      "direccion": {
+        "estado": "oficial",
+        "valor": "Av. Manuel Córdova Galarza S/N, San Antonio de Pichincha",
+        "fuentes": [
+          {
+            "nombre": "Ciudad Mitad del Mundo",
+            "url": "https://www.mitaddelmundo.gob.ec/",
+            "consultadaEl": "2026-12-17"
+          }
+        ]
+      },
+      "historia": {
+        "estado": "secundario",
+        "valor": "En 1736 una expedición geodésica francesa, la de La Condamine, estableció la línea ecuatorial. El monumento, de 30 m, se construyó entre 1979 y 1982 y el complejo se inauguró en 1992. Según mediciones GPS que cita Wikipedia, el monumento está a unos 240 m al sur de la línea real.",
+        "fuentes": [
+          {
+            "nombre": "Wikipedia (español)",
+            "url": "https://es.wikipedia.org/wiki/Ciudad_Mitad_del_Mundo",
+            "consultadaEl": "2026-12-17"
+          }
+        ]
+      },
+      "horarios": {
+        "estado": "oficial",
+        "valor": {
+          "resumen": "Abierto todos los días del año",
+          "lineas": [
+            "Lunes a viernes: 09:00–17:00",
+            "Sábado y domingo: 09:00–18:00"
+          ]
+        },
+        "fuentes": [
+          {
+            "nombre": "Ciudad Mitad del Mundo",
+            "url": "https://www.mitaddelmundo.gob.ec/",
+            "consultadaEl": "2026-12-17"
+          }
+        ]
+      },
+      "tarifas": {
+        "estado": "oficial",
+        "valor": {
+          "resumen": "Adultos, $5,00",
+          "lineas": [
+            "Adultos: $5,00",
+            "Niños y tercera edad: $2,50"
+          ]
+        },
+        "fuentes": [
+          {
+            "nombre": "Ciudad Mitad del Mundo",
+            "url": "https://www.mitaddelmundo.gob.ec/",
+            "consultadaEl": "2026-12-17"
+          }
+        ]
+      },
+      "webOficial": {
+        "estado": "oficial",
+        "valor": "https://www.mitaddelmundo.gob.ec/",
+        "fuentes": [
+          {
+            "nombre": "Ciudad Mitad del Mundo",
+            "url": "https://www.mitaddelmundo.gob.ec/",
+            "consultadaEl": "2026-12-17"
+          }
+        ]
+      },
+      "accesibilidad": {
+        "estado": "no_verificado",
+        "valor": null
+      },
+      "fotos": [
+        {
+          "variantes": [
+            {
+              "src": "/fotos/mitad-del-mundo-500.jpg",
+              "ancho": 500
+            },
+            {
+              "src": "/fotos/mitad-del-mundo-960.jpg",
+              "ancho": 960
+            }
+          ],
+          "ancho": 960,
+          "alto": 720,
+          "alt": "Monumento de piedra coronado por una esfera, con escalinata y banderas",
+          "autor": "Arabsalam",
+          "licencia": {
+            "nombre": "CC BY-SA 4.0",
+            "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+          },
+          "origen": {
+            "nombre": "Wikimedia Commons",
+            "url": "https://commons.wikimedia.org/wiki/File:Equator_Ecuador568.JPG"
+          }
+        }
+      ],
+      "slug": "mitad-del-mundo",
+      "ciudad": "quito",
+      "nombre": "Mitad del Mundo",
+      "categoria": "emblematicos",
+      "estado": "publicado",
+      "ubicacion": {
+        "estado": "secundario",
+        "valor": {
+          "lat": -0.00218,
+          "lng": -78.45583,
+          "precision": "exacta",
+          "referencia": "Monumento"
+        },
+        "fuentes": [
+          {
+            "nombre": "OpenStreetMap",
+            "url": "https://www.openstreetmap.org/way/797083220",
+            "consultadaEl": "2026-12-17"
+          }
+        ]
+      }
+    },
+    {
+      "direccion": {
+        "estado": "secundario",
+        "valor": "Cruce de Mariscal Foch y Reina Victoria, barrio La Mariscal",
+        "fuentes": [
+          {
+            "nombre": "Wikimedia Commons",
+            "url": "https://commons.wikimedia.org/wiki/File:Plaza-foch.jpg",
+            "consultadaEl": "2026-12-17"
+          }
+        ],
+        "discrepancias": [
+          {
+            "descripcion": "OpenStreetMap la sitúa en Reina Victoria y alrededores, barrio Mariscal Sucre",
+            "fuente": {
+              "nombre": "OpenStreetMap",
+              "url": "https://www.openstreetmap.org/way/30446542",
+              "consultadaEl": "2026-12-17"
+            }
+          }
+        ]
+      },
+      "historia": {
+        "estado": "no_verificado",
+        "valor": null
+      },
+      "horarios": {
+        "estado": "no_verificado",
+        "valor": null
+      },
+      "tarifas": {
+        "estado": "no_verificado",
+        "valor": null
+      },
+      "webOficial": {
+        "estado": "no_verificado",
+        "valor": null
+      },
+      "accesibilidad": {
+        "estado": "no_verificado",
+        "valor": null
+      },
+      "fotos": [
+        {
+          "variantes": [
+            {
+              "src": "/fotos/plaza-foch-500.jpg",
+              "ancho": 500
+            },
+            {
+              "src": "/fotos/plaza-foch-960.jpg",
+              "ancho": 960
+            }
+          ],
+          "ancho": 960,
+          "alto": 758,
+          "alt": "Plaza con locales y terrazas, letrero de colores «Foch Yeah» y una escultura curva",
+          "autor": "Pedro M. Martínez Corada, www.martinezcorada.es",
+          "licencia": {
+            "nombre": "CC BY-SA 4.0",
+            "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+          },
+          "origen": {
+            "nombre": "Wikimedia Commons",
+            "url": "https://commons.wikimedia.org/wiki/File:Plaza-foch.jpg"
+          }
+        }
+      ],
+      "slug": "plaza-foch",
+      "ciudad": "quito",
+      "nombre": "Plaza Foch",
+      "categoria": "emblematicos",
+      "estado": "publicado",
+      "ubicacion": {
+        "estado": "secundario",
+        "valor": {
+          "lat": -0.2029,
+          "lng": -78.49105,
+          "precision": "exacta"
+        },
+        "fuentes": [
+          {
+            "nombre": "OpenStreetMap",
+            "url": "https://www.openstreetmap.org/way/30446542",
+            "consultadaEl": "2026-12-17"
+          }
+        ]
+      }
+    },
+    {
+      "direccion": {
+        "estado": "no_verificado",
+        "valor": null
+      },
+      "historia": {
+        "estado": "secundario",
+        "valor": "La villa de San Francisco de Quito se fundó el 6 de diciembre de 1534.",
+        "fuentes": [
+          {
+            "nombre": "Wikipedia (español)",
+            "url": "https://es.wikipedia.org/wiki/Centro_hist%C3%B3rico_de_Quito",
+            "consultadaEl": "2026-12-17"
+          }
+        ]
+      },
+      "horarios": {
+        "estado": "no_verificado",
+        "valor": null
+      },
+      "tarifas": {
+        "estado": "no_verificado",
+        "valor": null
+      },
+      "webOficial": {
+        "estado": "no_verificado",
+        "valor": null
+      },
+      "accesibilidad": {
+        "estado": "no_verificado",
+        "valor": null
+      },
+      "fotos": [
+        {
+          "variantes": [
+            {
+              "src": "/fotos/centro-historico-500.jpg",
+              "ancho": 500
+            },
+            {
+              "src": "/fotos/centro-historico-960.jpg",
+              "ancho": 960
+            }
+          ],
+          "ancho": 960,
+          "alto": 723,
+          "alt": "Calle del Centro Histórico con una placa sobre el río Amazonas y la Virgen del Panecillo al fondo",
+          "autor": "Martín Vasco",
+          "licencia": {
+            "nombre": "CC BY-SA 4.0",
+            "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+          },
+          "origen": {
+            "nombre": "Wikimedia Commons",
+            "url": "https://commons.wikimedia.org/wiki/File:Calle_del_Centro_Hist%C3%B3rico_de_Quito_con_la_Virgen_del_Panecillo_al_fondo_y_placa_del_R%C3%ADo_Amazonas.jpg"
+          }
+        }
+      ],
+      "slug": "centro-historico",
+      "ciudad": "quito",
+      "nombre": "Centro Histórico",
+      "categoria": "emblematicos",
+      "estado": "publicado",
+      "ubicacion": {
+        "estado": "secundario",
+        "valor": {
+          "lat": -0.22745,
+          "lng": -78.51476,
+          "precision": "representativa",
+          "referencia": "Centro aproximado de la zona histórica"
+        },
+        "fuentes": [
+          {
+            "nombre": "OpenStreetMap",
+            "url": "https://www.openstreetmap.org/relation/89703",
+            "consultadaEl": "2026-12-17"
+          }
+        ]
+      }
+    },
+    {
+      "direccion": {
+        "estado": "secundario",
+        "valor": "Delimitado por las avenidas Patria (norte), Tarqui (sur), 10 de Agosto (oeste) y 6 de Diciembre (este); parroquia Itchimbía",
+        "fuentes": [
+          {
+            "nombre": "Wikipedia (español)",
+            "url": "https://es.wikipedia.org/wiki/Parque_El_Ejido",
+            "consultadaEl": "2026-12-17"
+          },
+          {
+            "nombre": "OpenStreetMap",
+            "url": "https://www.openstreetmap.org/way/24679567",
+            "consultadaEl": "2026-12-17"
+          }
+        ]
+      },
+      "historia": {
+        "estado": "secundario",
+        "valor": "El 25 de enero de 1535 el Cabildo delimitó los Ejidos del Rey, entre ellos el del norte. El 28 de enero de 1912 ocurrió la llamada «Hoguera Bárbara», con la quema de los cuerpos de Eloy Alfaro y de tres de sus seguidores. En 1922 pasó a ser el «Parque de Mayo», por el centenario de Pichincha.",
+        "fuentes": [
+          {
+            "nombre": "Wikipedia (español)",
+            "url": "https://es.wikipedia.org/wiki/Parque_El_Ejido",
+            "consultadaEl": "2026-12-17"
+          }
+        ]
+      },
+      "horarios": {
+        "estado": "oficial",
+        "valor": {
+          "resumen": "Abierto todos los días, de 05:00 a 19:00",
+          "lineas": [
+            "Todos los días: 05:00–19:00",
+            "Horario que el Municipio indica para sus parques metropolitanos"
+          ]
+        },
+        "fuentes": [
+          {
+            "nombre": "Quito Informa (Municipio de Quito)",
+            "url": "https://www.quitoinforma.gob.ec/2025/07/11/parques-metropolitanos-espacios-gratuitos-para-conectar-con-la-naturaleza-este-verano/",
+            "consultadaEl": "2026-12-17"
+          }
+        ]
+      },
+      "tarifas": {
+        "estado": "oficial",
+        "valor": {
+          "resumen": "Entrada gratuita",
+          "lineas": [
+            "Sin costo, según el Municipio, para sus parques metropolitanos"
+          ]
+        },
+        "fuentes": [
+          {
+            "nombre": "Quito Informa (Municipio de Quito)",
+            "url": "https://www.quitoinforma.gob.ec/2025/07/11/parques-metropolitanos-espacios-gratuitos-para-conectar-con-la-naturaleza-este-verano/",
+            "consultadaEl": "2026-12-17"
+          }
+        ]
+      },
+      "webOficial": {
+        "estado": "no_verificado",
+        "valor": null
+      },
+      "accesibilidad": {
+        "estado": "no_verificado",
+        "valor": null
+      },
+      "fotos": [
+        {
+          "variantes": [
+            {
+              "src": "/fotos/parque-el-ejido-500.jpg",
+              "ancho": 500
+            },
+            {
+              "src": "/fotos/parque-el-ejido-960.jpg",
+              "ancho": 960
+            }
+          ],
+          "ancho": 960,
+          "alto": 720,
+          "alt": "Chorros de agua de una fuente a ras de suelo, junto a plantas y árboles",
+          "autor": "David Adam Kess",
+          "licencia": {
+            "nombre": "CC BY-SA 4.0",
+            "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+          },
+          "origen": {
+            "nombre": "Wikimedia Commons",
+            "url": "https://commons.wikimedia.org/wiki/File:%28El_Ejido%2C_Quito%2C_Fountain%29_pic_a_Photography_by_David_Adam_Kess.jpg"
+          }
+        }
+      ],
+      "slug": "parque-el-ejido",
+      "ciudad": "quito",
+      "nombre": "Parque El Ejido",
+      "categoria": "emblematicos",
+      "estado": "publicado",
+      "ubicacion": {
+        "estado": "secundario",
+        "valor": {
+          "lat": -0.20886,
+          "lng": -78.49804,
+          "precision": "representativa",
+          "referencia": "Centro aproximado del parque"
+        },
+        "fuentes": [
+          {
+            "nombre": "OpenStreetMap",
+            "url": "https://www.openstreetmap.org/way/24679567",
+            "consultadaEl": "2026-12-17"
+          }
+        ]
+      }
+    }
+  ],
+  "recorridos": [
+    {
+      "slug": "un-dia-por-el-centro-historico",
+      "ciudad": "quito",
+      "nombre": "Un día por el Centro Histórico",
+      "descripcion": "Cinco paradas del Centro Histórico, de la Plaza Grande a la calle La Ronda, con dos iglesias y un museo entre ellas.",
+      "estado": "publicado",
+      "paradas": [
+        "plaza-grande",
+        "iglesia-de-la-compania-de-jesus",
+        "iglesia-de-san-francisco",
+        "museo-de-la-ciudad",
+        "calle-la-ronda"
+      ]
+    }
+  ]
+}

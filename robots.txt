@@ -1,0 +1,9 @@
+User-agent: *
+Disallow: /acceso
+Disallow: /registro
+Disallow: /invitacion
+Disallow: /cuenta
+Disallow: /mis-recuerdos
+Disallow: /recuerdos/
+Disallow: /albumes
+Disallow: /nuestra-historia
